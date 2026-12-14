@@ -1,7 +1,7 @@
 {
   "name": "@wyre-ai/node-iqms",
   "version": "1.0.3",
-  "description": "Node.js / TypeScript client library for IQMS / DELMIAworks (EnterpriseIQ) — Oracle read driver and optional WebAPI write driver",
+  "description": "Node.js / TypeScript client library for IQMS / DELMIAworks (EnterpriseIQ) \u2014 Oracle read driver and optional WebAPI write driver",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -67,5 +67,8 @@
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
+  },
+  "overrides": {
+    "tar@^7.0.0": "^7.5.24"
   }
 }
